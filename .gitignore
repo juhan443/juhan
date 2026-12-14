@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+mayhem_raw/
+*.json
+*.xlsx
+mayhem_*.csv
+collection/demo_output/
+
+!collection/matches.xlsx
+reproduced/
